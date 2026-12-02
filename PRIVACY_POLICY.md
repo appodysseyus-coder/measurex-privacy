@@ -49,7 +49,7 @@ The Pro pitch gauge reads the phone's motion sensor to estimate a roof slope. Th
 ## Google Maps and address search
 
 - **Map:** the satellite and map imagery comes from the Google Maps SDK for Android. To draw the map, your phone requests imagery for the area you're viewing. Google's SDK also collects some technical data on its own, such as device and app version details, crash information, your IP address and a pseudonymous SDK identifier, under the [Google Privacy Policy](https://policies.google.com/privacy) and [Google Maps/Google Earth Additional Terms](https://maps.google.com/help/terms_maps/).
-- **Address search:** the app uses Android's built-in geocoder. On most phones this sends the address you type, or the map coordinates you want an address for, to Google to look it up.
+- **Address search:** as you type an address, the text you type and the map area you are viewing (rounded to about 1 km) are sent to the Photon search service (photon.komoot.io, run by Komoot, using OpenStreetMap data). No account, device ID or key is sent. If that service is unavailable, the app falls back to Android's built-in geocoder, which on most phones sends the address you type, or the map coordinates you want an address for, to Google to look it up.
 - If the map can't load Google imagery, the app may show public-domain imagery from the U.S. Geological Survey (nationalmap.gov), which receives the map area being viewed.
 
 ## Purchases
