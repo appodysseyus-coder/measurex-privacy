@@ -1,17 +1,17 @@
-# MeasureX Privacy Policy
+# Roof & Land Measure Privacy Policy
 
-**Effective date:** November 2, 2026
-**App:** MeasureX for Android (com.appodyssey.measure), including MeasureX Pro
+**Effective date:** December 2, 2026
+**App:** Roof & Land Measure for Android (com.appodyssey.measure), including Roof & Land Measure Pro
 **Developer:** App Odyssey
 **Contact:** app.odyssey.us@gmail.com
 
-MeasureX measures area, distance and perimeter on a satellite map or by walking a boundary with GPS, and (with MeasureX Pro) roof area from pitch. This policy explains what the app does and doesn't do with your information.
+Roof & Land Measure measures area, distance and perimeter on a satellite map or by walking a boundary with GPS, and (with Roof & Land Measure Pro) roof area from pitch. This policy explains what the app does and doesn't do with your information.
 
 ## The short version
 
-- MeasureX has no accounts, ads, analytics or tracking code, and App Odyssey runs no server for it.
+- Roof & Land Measure has no accounts, ads, analytics or tracking code, and App Odyssey runs no server for it.
 - Your measurements, notes and settings are stored only on your phone. We never receive them.
-- The satellite map and address search are provided by Google. To show the map and find addresses, your phone sends Google the map area you're viewing or the address you type.
+- The satellite map comes from Google. As you type an address, the text you type and the map area you're viewing go to the Photon search service (photon.komoot.io, OpenStreetMap data). If that service is unavailable, the phone's geocoder is used, which on most phones sends the address to Google.
 - We don't sell or share your personal information.
 
 ## Information we collect
@@ -34,7 +34,7 @@ When you share an image, text, KML, GeoJSON, PDF, CSV, DXF or backup file, the a
 
 ## Location
 
-MeasureX uses your phone's location only while the app is open and you use a location feature:
+Roof & Land Measure uses your phone's location only while the app is open and you use a location feature:
 
 - **"My location":** shows where you are on the map.
 - **GPS walk:** records corners as you walk a boundary, averaging several readings for each corner. The screen stays on while you walk.
@@ -54,7 +54,7 @@ The Pro pitch gauge reads the phone's motion sensor to estimate a roof slope. Th
 
 ## Purchases
 
-MeasureX Pro will be sold through Google Play. If you buy it, Google Play handles the payment and we don't receive your payment details; the app only learns whether Pro is active on your Google account. During closed testing, Pro features are unlocked for testers and nothing is sold.
+Roof & Land Measure Pro will be sold through Google Play. If you buy it, Google Play handles the payment and we don't receive your payment details; the app only learns whether Pro is active on your Google account. During closed testing, Pro features are unlocked for testers and nothing is sold.
 
 ## Data sale and sharing
 
@@ -66,7 +66,7 @@ The app is built with open-source libraries (Capacitor, Leaflet, GeographicLib, 
 
 ## Children
 
-MeasureX is intended for people 13 and older. It isn't directed at children under 13, and we don't knowingly collect personal information from anyone, including children.
+Roof & Land Measure is intended for people 13 and older. It isn't directed at children under 13, and we don't knowingly collect personal information from anyone, including children.
 
 ## Security
 
